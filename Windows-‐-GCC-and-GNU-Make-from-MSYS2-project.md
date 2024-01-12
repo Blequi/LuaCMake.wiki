@@ -110,3 +110,8 @@
     ```cmd
     rmdir /S /Q Lua_working_dir_msys2
     ```
+
+Congratulations! You have built Lua 5.4.6 from the sources and installed it on ``%programfiles%\Lua\5.4.6``.
+
+> [!TIP]
+> Lua was installed on ``C:\Program Files\Lua\5.4.6`` if you are running a 64-bit operating system or ``C:\Program Files (x86)\Lua\5.4.6`` otherwise (*assuming your home drive is ``C:``*).
