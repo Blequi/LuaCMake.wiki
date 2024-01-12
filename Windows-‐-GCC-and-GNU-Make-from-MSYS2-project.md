@@ -95,7 +95,7 @@
     ```
 9. To ease the installation, set a variable ``LUA_VERSION`` to 5.4.6
     ```cmd
-    set LUA_VERSION=5.4.6
+    SET LUA_VERSION=5.4.6
     ```
 
     ![set LUA_VERSION variable](https://github.com/Blequi/LuaCMake/assets/8090926/f1eb5cdc-e753-4f36-bc18-96a9e316f70e)
