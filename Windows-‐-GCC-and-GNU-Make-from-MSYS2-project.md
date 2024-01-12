@@ -1,7 +1,7 @@
 ## Requirements
 
-* The software build system [CMake](https://cmake.org) must be installed (tested on ``cmake`` version 3.22.1);
-* A recent version of ``MSYS2`` must be installed, which can be found on [https://www.msys2.org](https://www.msys2.org);
+* The software build system [CMake](https://cmake.org) must be installed (tested on ``cmake`` version 3.22.1), which can be found at [https://cmake.org](https://cmake.org);
+* A recent version of ``MSYS2`` must be installed, which can be found at [https://www.msys2.org](https://www.msys2.org);
 * Internet connection if you plan to download Lua sources directly from [https://www.lua.org](https://www.lua.org) to follow the guide [Download Lua source code, build and install](#download-lua-source-code-build-and-install) below;
 * *Optional*: To follow this tutorial, the free software and open source distributed version control system ``git``, which can be downloaded from [https://git-scm.com](https://git-scm.com), must be installed to clone ``LuaCMake`` repository.
 
@@ -40,7 +40,7 @@
 
 2. Assuming you performed the standard install of MSYS2 at ``C:\msys64``, the required C toolchain for the packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make`` can be found at ``C:\msys64\mingw64\bin``. Therefore, you have to create a new entry to ``C:\msys64\mingw64\bin`` and move it up to the first position on the system Path environment variable.
 
-    ![msys2-env-vars](https://github.com/Blequi/LuaCMake/assets/8090926/fe9f06cb-18cb-49e7-af9e-c7d748142373)
+    ![msys2-env-vars](https://github.com/Blequi/LuaCMake/assets/8090926/72ccd869-b16e-4082-99d6-cf2afc0efd2d)
 
 ## Usage
 
