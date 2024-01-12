@@ -38,7 +38,7 @@
 
     ![env-vars](https://github.com/Blequi/LuaCMake/assets/8090926/786ebe9e-d4e5-45f2-bff0-09d0fec5b974)
 
-2. Assuming you performed the standard install of MSYS2 at ``C:\msys64``, the required C toolchain for the packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make`` can be found at ``C:\msys64\mingw64\bin``. Therefore, you have to place the directory ``C:\msys64\mingw64\bin`` in the first place on the system Path environment variable.
+2. Assuming you performed the standard install of MSYS2 at ``C:\msys64``, the required C toolchain for the packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make`` can be found at ``C:\msys64\mingw64\bin``. Therefore, you have to create a new entry to ``C:\msys64\mingw64\bin`` and move it up to the first position on the system Path environment variable.
 
     ![msys2-env-vars](https://github.com/Blequi/LuaCMake/assets/8090926/fe9f06cb-18cb-49e7-af9e-c7d748142373)
 
@@ -83,9 +83,9 @@
     git clone https://github.com/Blequi/LuaCMake.git LuaCMake
     ```
 
-9. Configure the Release build of Lua 5.4.6 to directory ``lua_build_dir_msys2``, installing files at ``%temp%\Lua\5.4.6``
+9. Configure the Release build of Lua 5.4.6 to directory ``lua_build_dir_msys2``, installing files at ``%programfiles%\Lua\5.4.6``
     ```cmd
-    cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DDOWNLOAD_LUA_SOURCES=ON -DLUA_VERSION=5.4.6 --install-prefix "%temp%\Lua\5.4.6" -S LuaCMake -B lua_build_dir_msys2
+    cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DDOWNLOAD_LUA_SOURCES=ON -DLUA_VERSION=5.4.6 --install-prefix "%programfiles%\Lua\5.4.6" -S LuaCMake -B lua_build_dir_msys2
     ```
 
 10. Perform the build of Lua 5.4.6 from the downloaded sources
@@ -93,14 +93,14 @@
     cmake --build lua_build_dir_msys2 --config Release
     ```
 
-11. Install Lua 5.4.6 at ``%temp%\Lua\5.4.6``
+11. Install Lua 5.4.6 at ``%programfiles%\Lua\5.4.6``
     ```cmd
     cmake --install lua_build_dir_msys2 --config Release
     ```
 
 12. Test Lua 5.4.6 just built
     ```cmd
-    "%temp%\Lua\5.4.6\bin\lua.exe" -v
+    "%programfiles%\Lua\5.4.6\bin\lua.exe" -v
     ```
 
 13. Change back to directory pointed by ``%temp%`` system environment variable
