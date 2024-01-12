@@ -68,14 +68,12 @@
 
     ![mingw32-make version](https://github.com/Blequi/LuaCMake/assets/8090926/848192b5-86ad-4aa2-85ff-7430c2ec8ae9)
 
-
 5. Change to directory pointed by ``%temp%`` system environment variable
     ```cmd
     cd %temp%
     ```
 
     ![Change to temp directory](https://github.com/Blequi/LuaCMake/assets/8090926/ffb2c819-3faa-4488-981e-25ee31098070)
-
 
 6. Create a directory to work on
     ```cmd
@@ -84,7 +82,6 @@
 
     ![Create a directory to work on](https://github.com/Blequi/LuaCMake/assets/8090926/169417a0-bc6c-417c-8798-d9d26cfa346a)
 
-
 7. Change to the working directory
     ```cmd
     cd Lua_working_dir_msys2
@@ -92,69 +89,59 @@
 
     ![Change to the working directory](https://github.com/Blequi/LuaCMake/assets/8090926/13ab0a60-8298-4a07-a3df-81e0cd9c51f6)
 
-
 8. Clone this repository to the folder LuaCMake
     ```cmd
     git clone https://github.com/Blequi/LuaCMake.git LuaCMake
     ```
+9. To ease the installation, set a variable ``LUA_VERSION`` to 5.4.6
 
-    
+    ![set LUA_VERSION variable](https://github.com/Blequi/LuaCMake/assets/8090926/f1eb5cdc-e753-4f36-bc18-96a9e316f70e)
 
-9. Configure the Release build of Lua 5.4.6 to directory ``lua_build_dir_msys2``, installing files at ``%programfiles%\Lua\5.4.6``
+10. Configure the Release build of Lua 5.4.6 to directory ``lua_build_dir_msys2``, installing files at ``%programfiles%\Lua\%LUA_VERSION%``
     ```cmd
-    cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DDOWNLOAD_LUA_SOURCES=ON -DLUA_VERSION=5.4.6 --install-prefix "%programfiles%\Lua\5.4.6" -S LuaCMake -B lua_build_dir_msys2
+    cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DDOWNLOAD_LUA_SOURCES=ON -DLUA_VERSION=%LUA_VERSION% --install-prefix "%programfiles%\Lua\%LUA_VERSION%" -S LuaCMake -B lua_build_dir_msys2
     ```
 
-    ![Configure the Release build](https://github.com/Blequi/LuaCMake/assets/8090926/6b9d7a3e-b5cd-43c2-864a-6cb1d7a76dcb)
+    ![build configuration command](https://github.com/Blequi/LuaCMake/assets/8090926/12ea9134-e43a-45b7-a461-628cf85060ac)
 
+    ![perform build configuration](https://github.com/Blequi/LuaCMake/assets/8090926/2ec8a825-85b2-41a1-bbcb-c8e7dec84f0c)
 
-    ![Perform the configuration](https://github.com/Blequi/LuaCMake/assets/8090926/6d4d8976-4bff-46d3-8c09-ac0ec14d13a9)
-
-
-10. Perform the build of Lua 5.4.6 from the downloaded sources
+11. Perform the build of Lua 5.4.6 from the downloaded sources
     ```cmd
     cmake --build lua_build_dir_msys2 --config Release
     ```
 
-    ![Write the build command](https://github.com/Blequi/LuaCMake/assets/8090926/cd46a339-e908-4425-9e6f-b913b8ee9f61)
+    ![build command](https://github.com/Blequi/LuaCMake/assets/8090926/e4b86328-276a-46db-9aa8-0a70df4b3b6f)
 
-
-    ![Perform the build](https://github.com/Blequi/LuaCMake/assets/8090926/2af9919c-78ed-4fa4-b478-b67ba83ce6f5)
-
-
-11. Install Lua 5.4.6 at ``%programfiles%\Lua\5.4.6``
+12. Install Lua 5.4.6 at ``%programfiles%\Lua\%LUA_VERSION%``
     ```cmd
     cmake --install lua_build_dir_msys2 --config Release
     ```
 
-    ![Install Lua](https://github.com/Blequi/LuaCMake/assets/8090926/a7e7e98e-2689-4598-847d-e5c9794bbd13)
+    ![Install Lua](https://github.com/Blequi/LuaCMake/assets/8090926/ddd2fcb8-deb2-46d4-a7c9-6e99de07489d)
 
-
-12. Test Lua 5.4.6 just built
+13. Test Lua 5.4.6 just built
     ```cmd
-    "%programfiles%\Lua\5.4.6\bin\lua.exe" -v
+    "%programfiles%\Lua\%LUA_VERSION%\bin\lua.exe" -v
     ```
 
-    ![Test Lua](https://github.com/Blequi/LuaCMake/assets/8090926/e7a6d781-e7c6-4bae-beec-759a7f3d6c04)
+    ![Test Lua](https://github.com/Blequi/LuaCMake/assets/8090926/a1518fec-7bf4-45dd-a7b8-ad791550dffd)
 
-
-13. Change back to directory pointed by ``%temp%`` system environment variable
+14. Change back to directory pointed by ``%temp%`` system environment variable
     ```cmd
     cd %temp%
     ```
 
-    ![Change back to temp directory](https://github.com/Blequi/LuaCMake/assets/8090926/2c2cbec8-9cb7-4d20-b6c1-8bae860e0a2f)
+    ![Change back to temp directory](https://github.com/Blequi/LuaCMake/assets/8090926/39f5697b-8f25-4665-af86-c74fae247a9e)
 
-
-14. Delete the working directory
+15. Delete the working directory
     ```cmd
     rmdir /S /Q Lua_working_dir_msys2
     ```
 
-    ![Delete the working directory](https://github.com/Blequi/LuaCMake/assets/8090926/fb2e5161-880b-454f-beb3-b62a4515e1bc)
+    ![Delete the working directory](https://github.com/Blequi/LuaCMake/assets/8090926/d7873aa6-ae02-41a5-85db-7609a2b0306c)
 
-
-Congratulations! You have built Lua 5.4.6 from the sources and installed it on ``%programfiles%\Lua\5.4.6``.
+Congratulations! You have built Lua 5.4.6 from the sources and installed it on ``%programfiles%\Lua\%LUA_VERSION%``.
 
 > [!TIP]
-> Lua was installed on ``C:\Program Files\Lua\5.4.6`` if you are running a 64-bit operating system or ``C:\Program Files (x86)\Lua\5.4.6`` otherwise (*assuming your home drive is ``C:``*).
+> Lua gets installed at ``C:\Program Files\Lua\5.4.6`` if you are running a 64-bit operating system or ``C:\Program Files (x86)\Lua\5.4.6`` otherwise (*assuming your home drive is ``C:``*).
