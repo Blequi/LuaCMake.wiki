@@ -6,4 +6,4 @@ Welcome to the wiki!
 
 ## Usage
 
-Have a read on our [Usage](../wiki/Usage) page to better understand how to use it.
+Have a read on our [Usage](Usage) page to better understand how to use it.
