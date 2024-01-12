@@ -2,7 +2,7 @@
 
 * The software build system [CMake](https://cmake.org) must be installed (tested on ``cmake`` version 3.22.1);
 * A recent version of Microsoft Visual Studio C/C++ Build Tools for native Windows development, which can be found on [https://visualstudio.microsoft.com/](https://visualstudio.microsoft.com/), must be installed (VS 2015 or newer);
-* An appropriate version of Windows SDK for the target Windows machine must be installed (you are looking for *Windows XY SDK*, where *XY* stands for Windows version, on [https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/));
+* An appropriate version of Windows SDK for the target Windows machine must be installed (you are looking for *Windows XY SDK*, where *XY* stands for Windows version) on [https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/));
 * Internet connection if you plan to download Lua sources directly from [https://www.lua.org](https://www.lua.org) following [Download Lua source code, build and install](#download-lua-source-code-build-and-install) below;
 * *Optional*: To follow this tutorial, the free software and open source distributed version control system ``git``, which can be downloaded from [https://git-scm.com](https://git-scm.com), must be installed to clone ``LuaCMake`` repository.
 
