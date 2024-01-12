@@ -94,6 +94,9 @@
     git clone https://github.com/Blequi/LuaCMake.git LuaCMake
     ```
 9. To ease the installation, set a variable ``LUA_VERSION`` to 5.4.6
+    ```cmd
+    set LUA_VERSION=5.4.6
+    ```
 
     ![set LUA_VERSION variable](https://github.com/Blequi/LuaCMake/assets/8090926/f1eb5cdc-e753-4f36-bc18-96a9e316f70e)
 
@@ -145,3 +148,6 @@ Congratulations! You have built Lua 5.4.6 from the sources and installed it on `
 
 > [!TIP]
 > Lua gets installed at ``C:\Program Files\Lua\5.4.6`` if you are running a 64-bit operating system or ``C:\Program Files (x86)\Lua\5.4.6`` otherwise (*assuming your home drive is ``C:``*).
+
+> [!TIP]
+> As you can see, redo the process with ``SET LUA_VERSION=5.1.5`` on step 9 to install Lua 5.1.5 on directory ``C:\Program Files\Lua\5.1.5``. This way, you can have multiple Lua versions installed on your machine.
