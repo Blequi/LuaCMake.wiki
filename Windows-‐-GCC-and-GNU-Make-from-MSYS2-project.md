@@ -1,7 +1,7 @@
 ## Requirements
 
 * The software build system [CMake](https://cmake.org) must be installed (tested on ``cmake`` version 3.22.1);
-* A recent version of ``MSYS2`` must be installed, which can be found on [https://www.msys2.org](https://www.msys2.org), together with the packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make``.
+* A recent version of ``MSYS2`` must be installed, which can be found on [https://www.msys2.org](https://www.msys2.org);
 * Internet connection if you plan to download Lua sources directly from [https://www.lua.org](https://www.lua.org) to follow the guide [Download Lua source code, build and install](#download-lua-source-code-build-and-install) below;
 * *Optional*: To follow this tutorial, the free software and open source distributed version control system ``git``, which can be downloaded from [https://git-scm.com](https://git-scm.com), must be installed to clone ``LuaCMake`` repository.
 
