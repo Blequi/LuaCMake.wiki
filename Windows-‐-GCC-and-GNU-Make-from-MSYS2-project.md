@@ -47,7 +47,9 @@
 ### Download Lua source code, build and install
 
 1. Make sure to perform the [Initial MSYS2 setup](#initial-msys2-setup)
-2. Open a new regular command prompt (``cmd.exe``)
+2. Open a new regular command prompt (``cmd.exe``) running as administrator
+    ![cmd running as administrator](https://github.com/Blequi/LuaCMake/assets/8090926/b487f695-a04f-4d50-af75-9ac0bebfdc80)
+
 > [!IMPORTANT]
 > **DO NOT** use Visual Studio command prompt.
 
