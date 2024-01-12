@@ -44,7 +44,8 @@
 
 9. Assuming you performed the standard install of MinGW at ``C:\MinGW``, the required C toolchain can be found at ``C:\MinGW\bin``. Therefore, you have to create a new entry to ``C:\MinGW\bin`` and move it up to the first position on the system Path environment variable.
 
-    ![mingw on top of path environment vars](https://github.com/Blequi/LuaCMake/assets/8090926/e44e7aaf-7c5e-4891-9823-5a5d6fac2211)
+    ![new entry to C:\MinGW\bin in the first position on the system Path environment variable](https://github.com/Blequi/LuaCMake/assets/8090926/0278b766-6337-49f1-b426-1b9725e9e1f8)
+
 
 ## Usage
 
