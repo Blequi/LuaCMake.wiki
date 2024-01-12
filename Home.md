@@ -8,7 +8,7 @@ Welcome to the wiki!
 
 The usage of **LuaCMake** is split by platform and different C toolchains:
 * Windows
-    * [Microsoft Visual Studio C/C++ x86/x64 Build Tools](windows---microsoft-visual-studio-cc-build-tools)
+    * [Microsoft Visual Studio C/C++ x86/x64 Build Tools](Windows-%E2%80%90-Microsoft-Visual-Studio-C-C---Build-Tools)
     * [GCC + GNU Make from MSYS2](Windows-MSYS2)
     * [GCC + GNU Make from MinGW](Windows-MinGW)
 * Unix
