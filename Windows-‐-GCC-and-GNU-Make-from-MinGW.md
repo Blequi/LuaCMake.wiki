@@ -161,4 +161,4 @@ Congratulations! You have built Lua 5.4.6 from the sources and installed it on `
 > Lua gets installed on ``C:\Program Files\Lua\5.4.6`` if you are running a 64-bit operating system or ``C:\Program Files (x86)\Lua\5.4.6`` otherwise (*assuming your home drive is ``C:``*).
 
 > [!TIP]
-> As you can see, redo the process with ``SET LUA_VERSION=5.1.5`` on step 9 to install Lua 5.1.5 on directory ``C:\Program Files\Lua\5.1.5``. This way, you can have multiple Lua versions installed on your machine.
+> As you can see, repeating this process with ``SET LUA_VERSION=5.1.5`` on step 9 leads to Lua 5.1.5 installation on directory ``C:\Program Files\Lua\5.1.5`` This way, you can have multiple Lua versions installed on your machine.
