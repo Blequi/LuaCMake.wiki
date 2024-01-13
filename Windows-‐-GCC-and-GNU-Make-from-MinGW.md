@@ -1,7 +1,7 @@
 ## Requirements
 
-* The software build system [CMake](https://cmake.org) must be installed (tested on ``cmake`` version 3.22.1), which can be found on [https://cmake.org](https://cmake.org);
-* The last version of ``MinGW`` must be installed, which can be found on [https://sourceforge.net/projects/mingw](https://sourceforge.net/projects/mingw);
+* The software build system [CMake](https://cmake.org) must be installed (tested on ``cmake`` version 3.22.1), which can be found at [https://cmake.org](https://cmake.org);
+* The last version of ``MinGW`` must be installed, which can be found at [https://sourceforge.net/projects/mingw](https://sourceforge.net/projects/mingw);
 * Internet connection if you plan to download Lua sources directly from [https://www.lua.org](https://www.lua.org) to follow the guide [Download Lua source code, build and install](#download-lua-source-code-build-and-install) below;
 * *Optional*: To follow this tutorial, the free software and open source distributed version control system ``git``, which can be downloaded from [https://git-scm.com](https://git-scm.com), must be installed to clone ``LuaCMake`` repository.
 
@@ -98,57 +98,67 @@
     ```cmd
     git clone https://github.com/Blequi/LuaCMake.git LuaCMake
     ```
-
-9. Configure the Release build of Lua 5.4.6 to directory ``lua_build_dir_mingw``, installing files at ``%programfiles%\Lua\5.4.6``
+9. To ease the installation, set a variable ``LUA_VERSION`` to 5.4.6
     ```cmd
-    cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DDOWNLOAD_LUA_SOURCES=ON -DLUA_VERSION=5.4.6 --install-prefix "%programfiles%\Lua\5.4.6" -S LuaCMake -B lua_build_dir_mingw
+    SET LUA_VERSION=5.4.6
     ```
 
-    ![Configure the Release build](https://github.com/Blequi/LuaCMake/assets/8090926/0cc8df5b-c91c-4909-bd2e-d467823fe4e7)
+    ![set a variable to Lua version](https://github.com/Blequi/LuaCMake/assets/8090926/e86013dc-b2c5-4d3f-854d-535f75dbe852)
 
-    ![Run the configure](https://github.com/Blequi/LuaCMake/assets/8090926/3b7892c5-064d-4610-9018-b1acd98d5f48)
+10. Configure the Release build of Lua 5.4.6 to directory ``lua_build_dir_mingw``, installing files at ``%programfiles%\Lua\%LUA_VERSION%``
+    ```cmd
+    cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DDOWNLOAD_LUA_SOURCES=ON -DLUA_VERSION=%LUA_VERSION% --install-prefix "%programfiles%\Lua\%LUA_VERSION%" -S LuaCMake -B lua_build_dir_mingw
+    ```
 
-10. Perform the build of Lua 5.4.6 from the downloaded sources
+    ![build configuration command](https://github.com/Blequi/LuaCMake/assets/8090926/5ed329a9-7530-43d7-9f54-8bf77ea7cc81)
+
+
+    ![perform build configuration](https://github.com/Blequi/LuaCMake/assets/8090926/77b1e34a-dbd7-4e7e-8f43-d6bf2e05790a)
+
+
+11. Perform the build of Lua 5.4.6 from the downloaded sources
     ```cmd
     cmake --build lua_build_dir_mingw --config Release
     ```
 
-    ![Perform the build](https://github.com/Blequi/LuaCMake/assets/8090926/3e797623-f52d-4267-bfc8-899a2aa02aec)
-
-    ![Verify the successful build](https://github.com/Blequi/LuaCMake/assets/8090926/06b3a8bb-6bba-4194-a111-d0a062faec59)
+    ![build command](https://github.com/Blequi/LuaCMake/assets/8090926/61ae906b-a8d0-4453-b57c-bf057926f095)
 
 
-11. Install Lua 5.4.6 at ``%programfiles%\Lua\5.4.6``
+    ![perform the build](https://github.com/Blequi/LuaCMake/assets/8090926/ff1fc976-8462-425e-900c-82f3e48727fc)
+
+
+12. Install Lua 5.4.6 at ``%programfiles%\Lua\%LUA_VERSION%``
     ```cmd
     cmake --install lua_build_dir_mingw --config Release
     ```
 
-    ![Install Lua](https://github.com/Blequi/LuaCMake/assets/8090926/dc64ad0d-2392-431b-843b-1a8d65bd8402)
+    ![Install Lua](https://github.com/Blequi/LuaCMake/assets/8090926/af8e1cd8-b779-4fb5-af34-319279404632)
 
-
-12. Test Lua 5.4.6 just built
+13. Test Lua 5.4.6 just built
     ```cmd
-    "%programfiles%\Lua\5.4.6\bin\lua.exe" -v
+    "%programfiles%\Lua\%LUA_VERSION%\bin\lua.exe" -v
     ```
 
-    ![Test Lua](https://github.com/Blequi/LuaCMake/assets/8090926/03482cac-8ec3-4e31-a12c-556fe19aed79)
+    ![Test Lua](https://github.com/Blequi/LuaCMake/assets/8090926/416983d9-43e7-47c5-856d-767023e186ac)
 
-
-13. Change back to directory pointed by ``%temp%`` system environment variable
+14. Change back to directory pointed by ``%temp%`` system environment variable
     ```cmd
     cd %temp%
     ```
 
-    ![Change back to temp directory](https://github.com/Blequi/LuaCMake/assets/8090926/7b6b06c7-a952-4963-a3ad-102f0f7b82d4)
+    ![Change back to temp directory](https://github.com/Blequi/LuaCMake/assets/8090926/8dd2c6cc-8b37-456a-96fb-9c96a158256f)
 
-14. Delete the working directory
+15. Delete the working directory
     ```cmd
     rmdir /S /Q Lua_working_dir_mingw
     ```
 
-    ![Delete the working directory](https://github.com/Blequi/LuaCMake/assets/8090926/3343ce46-f8bb-4cd5-9225-4b7b9732f38a)
+    ![Delete the working directory](https://github.com/Blequi/LuaCMake/assets/8090926/2923bf38-759b-4435-b729-234ff039eb17)
 
-Congratulations! You have built Lua 5.4.6 from the sources and installed it on ``%programfiles%\Lua\5.4.6``.
+Congratulations! You have built Lua 5.4.6 from the sources and installed it on ``%programfiles%\Lua\%LUA_VERSION%``.
+
+> [!NOTE]
+> Lua gets installed on ``C:\Program Files\Lua\5.4.6`` if you are running a 64-bit operating system or ``C:\Program Files (x86)\Lua\5.4.6`` otherwise (*assuming your home drive is ``C:``*).
 
 > [!TIP]
-> Lua was installed on ``C:\Program Files\Lua\5.4.6`` if you are running a 64-bit operating system or ``C:\Program Files (x86)\Lua\5.4.6`` otherwise (*assuming your home drive is ``C:``*).
+> As you can see, redo the process with ``SET LUA_VERSION=5.1.5`` on step 9 to install Lua 5.1.5 on directory ``C:\Program Files\Lua\5.1.5``. This way, you can have multiple Lua versions installed on your machine.
