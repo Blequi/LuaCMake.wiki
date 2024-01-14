@@ -1,29 +1,30 @@
 ## Requirements
 
 * The software build system [CMake](https://cmake.org) must be installed (tested on ``cmake`` version 3.22.1), which can be found at [https://cmake.org](https://cmake.org);
-* A recent version of ``MSYS2`` must be installed, which can be found at [https://www.msys2.org](https://www.msys2.org);
+* A recent version of ``MSYS2`` must be installed. See the guide [Initial MSYS2 install and setup](#initial-msys2-install-and-setup) below;
 * Internet connection if you plan to download Lua sources directly from [https://www.lua.org](https://www.lua.org) to follow the guide [Download Lua source code, build and install](#download-lua-source-code-build-and-install) below;
 * *Optional*: To follow this tutorial, the free software and open source distributed version control system ``git``, which can be downloaded from [https://git-scm.com](https://git-scm.com), must be installed to clone ``LuaCMake`` repository.
 
 ## Table of Contents
 
-* [Initial MSYS2 setup](#initial-msys2-setup)
+* [Initial MSYS2 install and setup](#initial-msys2-install-and-setup)
 * [Usage](#usage)
     * [Download Lua source code, build and install](#download-lua-source-code-build-and-install)
 
-## Initial MSYS2 setup
+## Initial MSYS2 install and setup
 
-1. Open MSYS2 MinGW64 terminal
+1. Visit [https://www.msys2.org](https://www.msys2.org), download MSYS2 installer and install it in the default location.
+2. Open MSYS2 MinGW64 terminal
 
     ![open msys2 mingw64 terminal](https://github.com/Blequi/LuaCMake/assets/8090926/2dde7aac-11f0-4482-8afa-dfe78682bf44)
 
-2. Update the system
+2. Update MSYS2 system
 
     ```bash
-    pacman -Sy
+    pacman -Syuu
     ```
 
-    ![update system](https://github.com/Blequi/LuaCMake/assets/8090926/af2477b6-d642-472e-9ad6-c22bdfc4d7f4)
+    ![update system](https://github.com/Blequi/LuaCMake/assets/8090926/71671024-5388-454d-b979-e09719f5185b)
 
 3. Install packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make``
 
@@ -46,7 +47,7 @@
 
 ### Download Lua source code, build and install
 
-1. Make sure to perform the [Initial MSYS2 setup](#initial-msys2-setup)
+1. Make sure to perform the [Initial MSYS2 install and setup](#initial-msys2-install-and-setup)
 2. Open a new regular command prompt (``cmd.exe``) running as administrator
 
     ![cmd running as administrator](https://github.com/Blequi/LuaCMake/assets/8090926/b487f695-a04f-4d50-af75-9ac0bebfdc80)
