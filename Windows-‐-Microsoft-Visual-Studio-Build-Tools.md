@@ -1,8 +1,8 @@
 ## Requirements
 
 * The software build system [CMake](https://cmake.org) must be installed (tested on ``cmake`` version 3.22.1), which can be found at [https://cmake.org](https://cmake.org);
-* A recent version of Microsoft Visual C++ Build Tools (MSVC) for native Windows development, which can be found at [https://visualstudio.microsoft.com/visual-cpp-build-tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/), must be installed (MSVC 2015 or newer);
-* An appropriate version of Windows SDK for the target Windows machine must be installed, which can be found at [https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)  (you are looking for *Windows XY SDK*, where *XY* stands for Windows version);
+* A recent version of Microsoft Visual C++ (MSVC) Build Tools for native Windows development must be installed (MSVC 2015 or newer). See the guide [Initial MSVC install](#initial-msvc-install) below;
+* An appropriate version of Windows SDK for the target Windows machine must be installed. See the guide [Initial Windows SDK install](#initial-windows-sdk-install) below;
 * Internet connection if you plan to download Lua sources directly from [https://www.lua.org](https://www.lua.org) following [Download Lua source code, build and install](#download-lua-source-code-build-and-install) below;
 * *Optional*: To follow this tutorial, the free software and open source distributed version control system ``git``, which can be downloaded from [https://git-scm.com](https://git-scm.com), must be installed to clone ``LuaCMake`` repository.
 
@@ -16,7 +16,7 @@
 ## Initial MSVC install
 
 > [!TIP]
-> Visual Studio is a feature-complete integrated development environment (IDE). As such, Microsoft packages a lot of content into Visual Studio that we will not use in this tutorial. Thus, in the following steps, I will show you a minimal installation to just get MSVC Build Tools to create x64/x86 applications. If you already have Visual Studio configured on your machine, just make sure to have MSVC C++ x64/x86 build tools installed.
+> Visual Studio is a feature-complete integrated development environment (IDE). As such, Microsoft packages a lot of content (some GBs) into Visual Studio Installer that is beyond our goal for this tutorial. Thus, in the following steps, a minimal installation showing how to get only the MSVC Build Tools to create x64/x86 applications will be presented. If you already have Visual Studio configured on your machine, just make sure to have MSVC x64/x86 build tools installed.
 
 1. Visit [https://visualstudio.microsoft.com/visual-cpp-build-tools](https://visualstudio.microsoft.com/visual-cpp-build-tools) and download (but do not execute) ``vs_BuildTools.exe`` from Microsoft.
 
@@ -29,14 +29,14 @@
     ```cmd
     "%userprofile%\Downloads\vs_BuildTools.exe" --add Microsoft.VisualStudio.Component.VC.Tools.x86.x64
     ```
-4. Just accept defaults, hit ``Install`` and proceed until the installation is done.
+4. Accept default recommendations, hit ``Install`` and proceed until the installation is done.
 
     ![msvc install](https://github.com/Blequi/LuaCMake/assets/8090926/e543a2cc-dda1-431a-9c81-80a6a653ff1a)
 
 ## Initial Windows SDK install
 
 > [!NOTE]
-> I am aware that, at the time of writing, Visual Studio Installer is able to install Windows SDK for Windows 10 or 11. However, the Windows SDK archive [https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/) also contains SDK versions even for Windows XP.
+> At the time of writing, Visual Studio Installer is able to install Windows SDK for Windows 10 or 11 too. However, as a general solution for people with limited knowledge, I recommend going to the Windows SDK archive [https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/) to look for the right version because it contains SDK versions even for Windows XP.
 
 > [!TIP]
 > Since I am writing this guide on a Windows 11 machine and Lua will run on my computer, I will just install the oldest Windows 11 SDK, which is *Windows SDK for Windows 11 (10.0.22000.194)*. If you are running a Windows 8.1 machine, then install Windows 8.1 SDK.
@@ -55,7 +55,7 @@
     ![Visual Studio command prompt running as administrator](https://github.com/Blequi/LuaCMake/assets/8090926/b3dcf239-2ac7-4fc3-bd0f-9ce7c1abb8b3)
 
 > [!NOTE]
-> ``x64 Native Tools Command Prompt for VS 2022`` is a cmd tailored to build 64-bit applications. If want to compile for x86, there is also a ``x86 Native Tools Command Prompt for VS 2022`` in the latest edition.
+> ``x64 Native Tools Command Prompt for VS 2022`` is a command prompt tailored to build 64-bit applications. If want to compile for x86, there is also a ``x86 Native Tools Command Prompt for VS 2022`` available.
 
 4. Change to directory pointed by ``%temp%`` system environment variable
     ```cmd
