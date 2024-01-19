@@ -12,4 +12,4 @@ The usage of ``LuaCMake`` is split by platform and different C toolchains:
     * [GCC + GNU Make from MSYS2](Windows-%E2%80%90-GCC-and-GNU-Make-from-MSYS2-project)
     * [GCC + GNU Make from MinGW](Windows-%E2%80%90-GCC-and-GNU-Make-from-MinGW)
 * Unix
-    * [GCC + GNU Make](GCC-Unix)
+    * [GCC + GNU Make](Unix-%E2%80%90-GCC-and-GNU-Make)
