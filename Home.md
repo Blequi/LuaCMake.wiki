@@ -2,9 +2,11 @@ Welcome to the wiki!
 
 ## Description
 
-**LuaCMake** provides a way to install [Lua](https://www.lua.org) on multiple platforms, supported by different C toolchains, throughout the powerful software build system [CMake](https://cmake.org). ``LuaCMake`` allows people with limited C/C++ skills to build ``Lua`` directly from the source code and install it on a target machine by the use of ``cmake``, alongside a C compiler toolchain installed.
+**LuaCMake** provides an easy way to install [Lua](https://www.lua.org) on Windows, supported by different C toolchains, throughout the powerful software build system [CMake](https://cmake.org). ``LuaCMake`` allows users with limited C/C++ skills to build ``Lua`` directly from the source code and install it on a target machine by the use of ``cmake``, alongside a C compiler toolchain installed.
 
 ## Usage
+
+Even though the main goal of ``LuaCMake`` is to install Lua on Windows, the development of ``LuaCMake`` happens on Linux. Thus, installation is also assured to work on the latest Ubuntu version.
 
 The usage of ``LuaCMake`` is split by platform and different C toolchains:
 * Windows
