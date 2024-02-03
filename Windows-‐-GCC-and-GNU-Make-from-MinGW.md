@@ -48,7 +48,7 @@
 
 10. Select system PATH environment variable and click ``Edit`` button
 
-    ![edit system path](https://github.com/Blequi/LuaCMake/assets/8090926/e2e6fc5f-a6b1-4bdb-a745-78ebb6663cd3)
+    ![edit system path](https://github.com/Blequi/LuaCMake/assets/8090926/57d41d41-8b70-4f1b-9317-348040b1337a)
 
 11. Assuming you performed the standard install of MinGW at ``C:\MinGW``, the required C toolchain can be found at ``C:\MinGW\bin``. So click ``New`` button in the right panel and type ``C:\MinGW\bin``
 
