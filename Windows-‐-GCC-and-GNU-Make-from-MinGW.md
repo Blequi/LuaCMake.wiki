@@ -42,10 +42,23 @@
 
     ![env-vars](https://github.com/Blequi/LuaCMake/assets/8090926/786ebe9e-d4e5-45f2-bff0-09d0fec5b974)
 
-9. Assuming you performed the standard install of MinGW at ``C:\MinGW``, the required C toolchain can be found at ``C:\MinGW\bin``. Therefore, you have to create a new entry to ``C:\MinGW\bin`` and move it up to the first position on the system Path environment variable.
+9. Click ``Environment Variables`` button
 
-    ![new entry to C:\MinGW\bin in the first position on the system Path environment variable](https://github.com/Blequi/LuaCMake/assets/8090926/0278b766-6337-49f1-b426-1b9725e9e1f8)
+    ![environment variables button](https://github.com/Blequi/LuaCMake/assets/8090926/9ad30158-fa19-4256-8e84-19018888a6db)
 
+10. Select system PATH environment variable and click ``Edit`` button
+
+    ![edit system path](https://github.com/Blequi/LuaCMake/assets/8090926/e2e6fc5f-a6b1-4bdb-a745-78ebb6663cd3)
+
+11. Assuming you performed the standard install of MinGW at ``C:\MinGW``, the required C toolchain can be found at ``C:\MinGW\bin``. So click ``New`` button in the right panel and type ``C:\MinGW\bin``
+
+    ![new entry](https://github.com/Blequi/LuaCMake/assets/8090926/e1a19096-82b0-4030-b8e2-a6bde6fa56c0)
+
+12. Then move the new entry ``C:\MinGW\bin`` to the first position on the system Path environment variable.
+
+    ![move up to the first position on the system Path environment variable](https://github.com/Blequi/LuaCMake/assets/8090926/3f8701e2-36d4-4461-aeb7-395dbbbf2c33)
+
+13. Hit ``Ok`` in the dialogs to save the changes.
 
 ## Usage
 
