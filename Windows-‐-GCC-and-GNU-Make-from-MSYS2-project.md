@@ -18,7 +18,7 @@
 
     ![open msys2 mingw64 terminal](https://github.com/Blequi/LuaCMake/assets/8090926/2dde7aac-11f0-4482-8afa-dfe78682bf44)
 
-2. Update MSYS2 system
+3. Update MSYS2 system
 
     ```bash
     pacman -Syuu
@@ -26,7 +26,7 @@
 
     ![update system](https://github.com/Blequi/LuaCMake/assets/8090926/71671024-5388-454d-b979-e09719f5185b)
 
-3. Install packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make``
+4. Install packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make``
 
     ```bash
     pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-make
@@ -34,14 +34,27 @@
 
     ![install mingw64 packages](https://github.com/Blequi/LuaCMake/assets/8090926/66f17846-b459-48dd-bfbf-2f5fa7685388)
 
-
-1. Open the system environment variables
+5. Open the system environment variables
 
     ![env-vars](https://github.com/Blequi/LuaCMake/assets/8090926/786ebe9e-d4e5-45f2-bff0-09d0fec5b974)
 
-2. Assuming you performed the standard install of MSYS2 at ``C:\msys64``, the required C toolchain for the packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make`` can be found at ``C:\msys64\mingw64\bin``. Therefore, you have to create a new entry to ``C:\msys64\mingw64\bin`` and move it up to the first position on the system Path environment variable.
+6. Click ``Environment Variables`` button
 
-    ![msys2-env-vars](https://github.com/Blequi/LuaCMake/assets/8090926/72ccd869-b16e-4082-99d6-cf2afc0efd2d)
+    ![environment variables button](https://github.com/Blequi/LuaCMake/assets/8090926/9ad30158-fa19-4256-8e84-19018888a6db)
+
+7. Select system PATH environment variable and click ``Edit`` button
+
+    ![edit system path](https://github.com/Blequi/LuaCMake/assets/8090926/57d41d41-8b70-4f1b-9317-348040b1337a)
+
+8. Assuming you performed the standard install of MSYS2 at ``C:\msys64``, the required C toolchain for the packages ``mingw-w64-x86_64-gcc`` and ``mingw-w64-x86_64-make`` can be found at ``C:\msys64\mingw64\bin``. So click ``New`` button in the right panel and type ``C:\msys64\mingw64\bin``
+
+    ![new entry](https://github.com/Blequi/LuaCMake/assets/8090926/25326953-c4f1-476d-9ac5-637199ebda47)
+
+9. Then move the new entry ``C:\msys64\mingw64\bin`` to the first position on the system Path environment variable.
+
+    ![move up to the first position on the system Path environment variable](https://github.com/Blequi/LuaCMake/assets/8090926/0e098a2b-74b0-475e-8222-dbe85094a12d)
+
+10. Hit ``Ok`` in the dialogs to save the changes.
 
 ## Usage
 
